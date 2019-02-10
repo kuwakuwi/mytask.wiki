@@ -8,7 +8,7 @@ Analysis : 3 Bad Design UI Examples
 ### Description
 Musrenbang2019 ,site which display list subimitted proposal for development planning discussion by
 Goverment of Surabaya city ,and maintance by this local institution.
-Proposals which will discuss in that forum is from surabaya people,they can watching over about all proposals that had beed submitted to goverment , and keep their eye upon their proposal actualization.
+Proposals which will discuss in that forum is from surabaya people. They can watching over about all proposals that had beed submitted to goverment , and keep their eye upon their proposal actualization.
 Main of this site is display proposals in tables that consist of no,name of proposals "usulan fisik/non fisik" ,budget "Plafon Anggaran", unit "satuan". Another feature is administator's feature which can only access by their institution  team.
 ### Analysis Design
 
